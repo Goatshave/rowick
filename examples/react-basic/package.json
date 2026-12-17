@@ -18,7 +18,7 @@
     "lucide-react": "^1.57.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "vite": "^8.3.4",
+    "vite": "^8.3.7",
     "@rowick/example-shared-server": "workspace:*"
   },
   "devDependencies": {
